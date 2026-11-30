@@ -1,54 +1,54 @@
 {
   "summary": {
     "train_matches": 37941,
-    "test_matches": 10130,
+    "test_matches": 10295,
     "test_from": "2025-07-01",
-    "test_to": "2026-11-25",
-    "base_rate": 0.79822309970385,
-    "brier_model": 0.16035428930364243,
-    "brier_baseline": 0.16140277400683978,
-    "logloss_model": 0.5006262467746331,
-    "logloss_baseline": 0.5038660537711244
+    "test_to": "2026-11-29",
+    "base_rate": 0.7983487129674599,
+    "brier_model": 0.16030620465896314,
+    "brier_baseline": 0.16133248341882936,
+    "logloss_model": 0.5005403955101906,
+    "logloss_baseline": 0.5037072231960991
   },
   "thresholds": [
     {
       "threshold": 0.8,
-      "picks": 3154,
-      "per_week": 45.2,
-      "hit_rate": 0.8306911857958148,
-      "avg_pred": 0.819223387766753,
+      "picks": 3229,
+      "per_week": 45.9,
+      "hit_rate": 0.8309074016723443,
+      "avg_pred": 0.8193779667017029,
       "fair_odds_hit": 1.204
     },
     {
       "threshold": 0.82,
-      "picks": 1238,
-      "per_week": 17.8,
-      "hit_rate": 0.8376413570274637,
-      "avg_pred": 0.8344796281896603,
-      "fair_odds_hit": 1.194
+      "picks": 1282,
+      "per_week": 18.2,
+      "hit_rate": 0.8361934477379095,
+      "avg_pred": 0.834623666154405,
+      "fair_odds_hit": 1.196
     },
     {
       "threshold": 0.84,
-      "picks": 315,
-      "per_week": 4.5,
-      "hit_rate": 0.8888888888888888,
-      "avg_pred": 0.8519177817479601,
-      "fair_odds_hit": 1.125
+      "picks": 334,
+      "per_week": 4.8,
+      "hit_rate": 0.8832335329341318,
+      "avg_pred": 0.8519193129609479,
+      "fair_odds_hit": 1.132
     },
     {
       "threshold": 0.86,
-      "picks": 59,
-      "per_week": 0.8,
-      "hit_rate": 0.8983050847457628,
-      "avg_pred": 0.8703033944679505,
-      "fair_odds_hit": 1.113
+      "picks": 62,
+      "per_week": 0.9,
+      "hit_rate": 0.8870967741935484,
+      "avg_pred": 0.8702916188741825,
+      "fair_odds_hit": 1.127
     },
     {
       "threshold": 0.88,
       "picks": 14,
       "per_week": 0.2,
       "hit_rate": 0.9285714285714286,
-      "avg_pred": 0.8835201352429005,
+      "avg_pred": 0.8835201352428907,
       "fair_odds_hit": 1.077
     },
     {
