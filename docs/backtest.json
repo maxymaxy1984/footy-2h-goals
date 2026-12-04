@@ -1,20 +1,20 @@
 {
   "summary": {
     "train_matches": 37941,
-    "test_matches": 10345,
+    "test_matches": 10346,
     "test_from": "2025-07-01",
-    "test_to": "2026-12-02",
-    "base_rate": 0.7981633639439343,
-    "brier_model": 0.16040248219601944,
-    "brier_baseline": 0.16143620090435878,
-    "logloss_model": 0.5007521582210589,
-    "logloss_baseline": 0.503941586121963
+    "test_to": "2026-12-03",
+    "base_rate": 0.7981828726077711,
+    "brier_model": 0.16039120501077697,
+    "brier_baseline": 0.16142528425899047,
+    "logloss_model": 0.5007264332512303,
+    "logloss_baseline": 0.5039169185653203
   },
   "thresholds": [
     {
       "threshold": 0.8,
       "picks": 3250,
-      "per_week": 46.0,
+      "per_week": 45.9,
       "hit_rate": 0.8307692307692308,
       "avg_pred": 0.819354241310361,
       "fair_odds_hit": 1.204
