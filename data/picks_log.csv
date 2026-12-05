@@ -12,9 +12,9 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-02 19:45:00,Italy Serie A,Atalanta,Parma,Next best,0.7766071635721918,1.288,2026-11-02,2,WIN
 2026-11-02 19:45:00,France Ligue 2,Reims,Sochaux,Next best,0.7633626739449404,1.31,2026-11-02,0,LOSS
 2026-11-02 19:45:00,France Ligue 1,Lorient,Brest,Next best,0.8172959562674109,1.224,2026-11-02,2,WIN
-2026-11-02 20:00:00,Spain La Liga,La Coruna,Osasuna,Next best,0.8095799597053861,1.235,2026-11-02,2,WIN
-2026-11-02 20:00:00,England Premier League,Newcastle,Everton,Next best,0.8017133152405309,1.247,2026-11-02,1,WIN
 2026-11-02 20:00:00,Spain Segunda,Mallorca,Cadiz,Next best,0.76740486258986,1.303,2026-11-02,3,WIN
+2026-11-02 20:00:00,England Premier League,Newcastle,Everton,Next best,0.8017133152405309,1.247,2026-11-02,1,WIN
+2026-11-02 20:00:00,Spain La Liga,La Coruna,Osasuna,Next best,0.8095799597053861,1.235,2026-11-02,2,WIN
 2026-11-02 20:15:00,Portugal Primeira Liga,Benfica,Alverca,Next best,0.8192372500554521,1.221,2026-11-02,1,WIN
 2026-11-02 20:15:00,Portugal Primeira Liga,Gil Vicente,Guimaraes,Next best,0.7771819780190524,1.287,2026-11-02,0,LOSS
 2026-11-03 19:45:00,England Championship,Portsmouth,Swansea,Next best,0.7669241101626839,1.304,2026-11-03,3,WIN
@@ -28,8 +28,8 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-03 19:45:00,England Championship,QPR,Burnley,Next best,0.7890807563380949,1.267,2026-11-03,1,WIN
 2026-11-03 20:00:00,England Championship,Birmingham,Millwall,Next best,0.7653120971486741,1.307,2026-11-03,0,LOSS
 2026-11-03 20:00:00,England Championship,West Brom,Southampton,Next best,0.7828888746305822,1.277,2026-11-03,1,WIN
-2026-11-04 19:45:00,England Championship,Cardiff,West Ham,Next best,0.7785172966288662,1.284,2026-11-03,3,WIN
 2026-11-04 19:45:00,England Championship,Wrexham,Middlesbrough,Next best,0.8004649404077191,1.249,2026-11-03,2,WIN
+2026-11-04 19:45:00,England Championship,Cardiff,West Ham,Next best,0.7785172966288662,1.284,2026-11-03,3,WIN
 2026-11-04 20:00:00,England Championship,Bristol City,Wolves,Next best,0.7576990005198029,1.32,2026-11-03,2,WIN
 2026-11-06 19:00:00,Netherlands Eredivisie,Willem II,Zwolle,Next best,0.8517863901397121,1.174,2026-11-06,0,LOSS
 2026-11-06 19:30:00,Germany Bundesliga,Hamburg,M'gladbach,Next best,0.833654458866144,1.2,2026-11-06,2,WIN
@@ -60,8 +60,8 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-08 16:15:00,France Ligue 1,Brest,Lyon,Next best,0.8062496610429832,1.24,2026-11-08,1,WIN
 2026-11-08 16:30:00,Germany Bundesliga,Freiburg,Union Berlin,Next best,0.8440236237758092,1.185,2026-11-06,2,WIN
 2026-11-08 16:30:00,England Premier League,Man United,Aston Villa,Next best,0.8232229420655491,1.215,2026-11-08,4,WIN
-2026-11-08 17:30:00,Belgium Pro League,St. Gilloise,Genk,Next best,0.8069225253402995,1.239,2026-11-08,1,WIN
 2026-11-08 17:30:00,Spain La Liga,Celta,Levante,Next best,0.8029309182622634,1.245,2026-11-08,0,LOSS
+2026-11-08 17:30:00,Belgium Pro League,St. Gilloise,Genk,Next best,0.8069225253402995,1.239,2026-11-08,1,WIN
 2026-11-08 18:15:00,Belgium Pro League,St Truiden,Waregem,Next best,0.8223429243844568,1.216,2026-11-08,2,WIN
 2026-11-08 18:30:00,Germany Bundesliga,Hoffenheim,Schalke 04,Next best,0.8256903624088295,1.211,2026-11-07,1,WIN
 2026-11-08 18:30:00,Italy Serie B,Vicenza,Cremonese,Next best,0.758635579000348,1.318,2026-11-08,3,WIN
@@ -70,29 +70,29 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-08 19:45:00,France Ligue 1,Lens,Marseille,Next best,0.844528279405485,1.184,2026-11-06,1,WIN
 2026-11-08 19:45:00,Italy Serie A,Fiorentina,Juventus,Next best,0.7857378944888208,1.273,2026-11-08,2,WIN
 2026-11-08 20:00:00,Spain La Liga,Ath Madrid,Barcelona,Next best,0.8354647675970099,1.197,2026-11-06,1,WIN
-2026-11-08 20:30:00,Portugal Primeira Liga,Estrela,Benfica,Next best,0.8196898314333555,1.22,2026-11-08,4,WIN
 2026-11-08 20:30:00,Portugal Primeira Liga,Rio Ave,Sp Braga,Next best,0.7960653976600058,1.256,2026-11-08,1,WIN
+2026-11-08 20:30:00,Portugal Primeira Liga,Estrela,Benfica,Next best,0.8196898314333555,1.22,2026-11-08,4,WIN
 2026-11-09 19:30:00,Spain Segunda,Sabadell,Sociedad B,Next best,0.7653897188015305,1.307,2026-11-08,0,LOSS
-2026-11-14 15:00:00,England National League,Yeovil,Boreham Wood,Next best,0.8488791877188204,1.178,2026-11-13,1,WIN
-2026-11-14 15:00:00,England National League,Hartlepool,Wealdstone,Next best,0.8294208370627292,1.206,2026-11-13,2,WIN
-2026-11-14 15:00:00,England National League,Scunthorpe,Worthing,Next best,0.8456498932568857,1.183,2026-11-13,1,WIN
-2026-11-14 15:00:00,England National League,Southend,Aldershot,Next best,0.833616009340412,1.2,2026-11-13,2,WIN
-2026-11-14 15:00:00,England National League,Gateshead,Barrow,Next best,0.8360500285748141,1.196,2026-11-13,2,WIN
-2026-11-14 15:00:00,England National League,Sutton,Solihull,Next best,0.8237133227916238,1.214,2026-11-13,1,WIN
-2026-11-14 15:00:00,England National League,Eastleigh,Fylde,Next best,0.825358343506621,1.212,2026-11-13,2,WIN
-2026-11-14 15:00:00,England National League,Carlisle,Boston Utd,Next best,0.8410083314693112,1.189,2026-11-13,1,WIN
-2026-11-14 15:00:00,England National League,Harrogate,Altrincham,Next best,0.8282785534686672,1.207,2026-11-13,4,WIN
-2026-11-14 15:00:00,England League One,Stockport,Reading,Next best,0.822049802115391,1.216,2026-11-13,1,WIN
-2026-11-14 15:00:00,England National League,Hornchurch,Tamworth,Next best,0.8158948110922052,1.226,2026-11-13,1,WIN
-2026-11-14 15:00:00,Scotland League One,East Kilbride,Alloa,Next best,0.8155056104486976,1.226,2026-11-13,3,WIN
-2026-11-14 15:00:00,Scotland League Two,Dumbarton,Annan Athletic,Next best,0.8144422704697442,1.228,2026-11-13,2,WIN
 2026-11-14 15:00:00,Scotland League Two,Edinburgh City,Clyde,Next best,0.8286742244471155,1.207,2026-11-13,4,WIN
+2026-11-14 15:00:00,Scotland League Two,Dumbarton,Annan Athletic,Next best,0.8144422704697442,1.228,2026-11-13,2,WIN
+2026-11-14 15:00:00,Scotland League One,East Kilbride,Alloa,Next best,0.8155056104486976,1.226,2026-11-13,3,WIN
+2026-11-14 15:00:00,England National League,Hornchurch,Tamworth,Next best,0.8158948110922052,1.226,2026-11-13,1,WIN
+2026-11-14 15:00:00,England League One,Stockport,Reading,Next best,0.822049802115391,1.216,2026-11-13,1,WIN
+2026-11-14 15:00:00,England National League,Harrogate,Altrincham,Next best,0.8282785534686672,1.207,2026-11-13,4,WIN
+2026-11-14 15:00:00,England National League,Carlisle,Boston Utd,Next best,0.8410083314693112,1.189,2026-11-13,1,WIN
+2026-11-14 15:00:00,England National League,Southend,Aldershot,Next best,0.833616009340412,1.2,2026-11-13,2,WIN
+2026-11-14 15:00:00,England National League,Sutton,Solihull,Next best,0.8237133227916238,1.214,2026-11-13,1,WIN
+2026-11-14 15:00:00,England National League,Gateshead,Barrow,Next best,0.8360500285748141,1.196,2026-11-13,2,WIN
+2026-11-14 15:00:00,England National League,Scunthorpe,Worthing,Next best,0.8456498932568857,1.183,2026-11-13,1,WIN
+2026-11-14 15:00:00,England National League,Hartlepool,Wealdstone,Next best,0.8294208370627292,1.206,2026-11-13,2,WIN
+2026-11-14 15:00:00,England National League,Yeovil,Boreham Wood,Next best,0.8488791877188204,1.178,2026-11-13,1,WIN
+2026-11-14 15:00:00,England National League,Eastleigh,Fylde,Next best,0.825358343506621,1.212,2026-11-13,2,WIN
 2026-11-14 17:30:00,Spain Segunda,Almeria,Andorra,Next best,0.8141723320879278,1.228,2026-11-13,1,WIN
 2026-11-14 20:00:00,Spain Segunda,Oviedo,Girona,Next best,0.7559770351323691,1.323,2026-11-14,3,WIN
 2026-11-15 13:00:00,Spain Segunda,Tenerife,Ceuta,Next best,0.7673233777928399,1.303,2026-11-14,1,WIN
 2026-11-15 15:15:00,Spain Segunda,Granada,Las Palmas,Next best,0.7900271578819326,1.266,2026-11-14,1,WIN
-2026-11-15 17:30:00,Spain Segunda,Eibar,Cadiz,Next best,0.7820295113148134,1.279,2026-11-14,2,WIN
 2026-11-15 17:30:00,Spain Segunda,Eldense,Sabadell,Next best,0.7699536194642923,1.299,2026-11-14,0,LOSS
+2026-11-15 17:30:00,Spain Segunda,Eibar,Cadiz,Next best,0.7820295113148134,1.279,2026-11-14,2,WIN
 2026-11-16 19:30:00,Spain Segunda,Albacete,Celta B,Next best,0.7816276094081827,1.279,2026-11-14,0,LOSS
 2026-11-20 19:30:00,Germany Bundesliga,Bayern Munich,FC Koln,Pick,0.897915932265554,1.114,2026-11-20,0,LOSS
 2026-11-20 19:45:00,England National League,Southend,Boreham Wood,Next best,0.8492957342276434,1.177,2026-11-20,2,WIN
@@ -106,8 +106,8 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-21 15:00:00,England National League,Barrow,Carlisle,Next best,0.8453310402447646,1.183,2026-11-20,1,WIN
 2026-11-21 15:30:00,Netherlands Eredivisie,Nijmegen,PSV Eindhoven,Pick,0.8673898188257718,1.153,2026-11-20,2,WIN
 2026-11-21 17:30:00,England National League,Yeovil,Forest Green,Next best,0.8284325892659534,1.207,2026-11-21,4,WIN
-2026-11-21 17:45:00,Netherlands Eredivisie,Feyenoord,Excelsior,Pick,0.8708708403018178,1.148,2026-11-20,2,WIN
 2026-11-21 17:45:00,Netherlands Eredivisie,Utrecht,Cambuur,Pick,0.8643988762623197,1.157,2026-11-20,4,WIN
+2026-11-21 17:45:00,Netherlands Eredivisie,Feyenoord,Excelsior,Pick,0.8708708403018178,1.148,2026-11-20,2,WIN
 2026-11-21 19:45:00,France Ligue 1,Monaco,Auxerre,Next best,0.8429714923943641,1.186,2026-11-20,1,WIN
 2026-11-21 19:45:00,France Ligue 1,Strasbourg,Brest,Next best,0.8339571494346638,1.199,2026-11-21,0,LOSS
 2026-11-21 20:00:00,Netherlands Eredivisie,Groningen,Heerenveen,Next best,0.8459759832788025,1.182,2026-11-20,3,WIN
@@ -140,8 +140,8 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-23 19:45:00,Italy Serie A,Monza,Fiorentina,Next best,0.8251029561013447,1.212,2026-11-22,2,WIN
 2026-11-23 19:45:00,France Ligue 2,Sochaux,Dunkerque,Next best,0.7746675762868843,1.291,2026-11-22,3,WIN
 2026-11-23 19:45:00,France Ligue 2,Nantes,Grenoble,Next best,0.7720522376481287,1.295,2026-11-22,1,WIN
-2026-11-23 20:00:00,Spain La Liga,Levante,Elche,Next best,0.8141563522393341,1.228,2026-11-22,2,WIN
 2026-11-23 20:00:00,England Premier League,Brentford,Everton,Next best,0.8001143143121938,1.25,2026-11-22,2,WIN
+2026-11-23 20:00:00,Spain La Liga,Levante,Elche,Next best,0.8141563522393341,1.228,2026-11-22,2,WIN
 2026-11-24 19:45:00,England National League,Woking,Worthing,Next best,0.8331101293291181,1.2,2026-11-24,5,WIN
 2026-11-24 19:45:00,England National League,Altrincham,Wealdstone,Next best,0.8204429243254205,1.219,2026-11-24,3,WIN
 2026-11-24 19:45:00,England National League,Scunthorpe,Gateshead,Next best,0.828434155288141,1.207,2026-11-24,1,WIN
@@ -154,10 +154,10 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-24 19:45:00,England League Two,Crawley Town,Barnet,Next best,0.8109981020383069,1.233,2026-11-24,0,LOSS
 2026-11-24 20:00:00,Scotland Premiership,Rangers,Aberdeen,Next best,0.8163986071566249,1.225,2026-11-24,4,WIN
 2026-11-25 18:00:00,Italy Serie B,Cremonese,Avellino,Next best,0.7489873550755066,1.335,2026-11-25,1,WIN
+2026-11-25 19:00:00,England National League,Boreham Wood,Aldershot,Next best,0.8477461312166623,1.18,2026-11-24,2,WIN
+2026-11-25 19:00:00,Italy Serie B,Mantova,Arezzo,Next best,0.8104341227756072,1.234,2026-11-25,2,WIN
 2026-11-25 19:00:00,Italy Serie B,Padova,Sampdoria,Next best,0.7539825541907381,1.326,2026-11-25,1,WIN
 2026-11-25 19:00:00,Italy Serie B,Pisa,Modena,Next best,0.7652250495694215,1.307,2026-11-25,2,WIN
-2026-11-25 19:00:00,Italy Serie B,Mantova,Arezzo,Next best,0.8104341227756072,1.234,2026-11-25,2,WIN
-2026-11-25 19:00:00,England National League,Boreham Wood,Aldershot,Next best,0.8477461312166623,1.18,2026-11-24,2,WIN
 2026-11-25 19:45:00,England Championship,Bolton,West Brom,Next best,0.7811035853739758,1.28,2026-11-25,3,WIN
 2026-11-25 19:45:00,England National League,Harrogate,Kidderminster,Next best,0.8135097522876257,1.229,2026-11-24,3,WIN
 2026-11-25 19:45:00,England Championship,Watford,Blackburn,Next best,0.754430527991756,1.326,2026-11-25,1,WIN
@@ -170,11 +170,11 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-11-28 12:30:00,England National League,Woking,Barrow,Next best,0.8461815710506028,1.182,2026-11-27,1,WIN
 2026-11-28 14:30:00,Germany Bundesliga,Hamburg,Bayern Munich,Pick,0.8685200797349247,1.151,2026-11-27,0,LOSS
 2026-11-28 14:30:00,Germany Bundesliga,FC Koln,Elversberg,Next best,0.8546589186279226,1.17,2026-11-27,2,WIN
-2026-11-28 15:00:00,England National League,Harrogate,Yeovil,Next best,0.8572345767601778,1.167,2026-11-27,,
 2026-11-28 15:00:00,Belgium Pro League,Westerlo,RAAL La Louviere,Next best,0.8440839897352534,1.185,2026-11-27,2,WIN
-2026-11-28 15:00:00,England National League,Altrincham,Worthing,Next best,0.8449826726227856,1.183,2026-11-27,2,WIN
-2026-11-28 15:00:00,England National League,Boreham Wood,Gateshead,Next best,0.8546364140706457,1.17,2026-11-27,3,WIN
 2026-11-28 15:00:00,England National League,Forest Green,Tamworth,Next best,0.8506090289711963,1.176,2026-11-27,4,WIN
+2026-11-28 15:00:00,England National League,Boreham Wood,Gateshead,Next best,0.8546364140706457,1.17,2026-11-27,3,WIN
+2026-11-28 15:00:00,England National League,Harrogate,Yeovil,Next best,0.8572345767601778,1.167,2026-11-27,,
+2026-11-28 15:00:00,England National League,Altrincham,Worthing,Next best,0.8449826726227856,1.183,2026-11-27,2,WIN
 2026-11-28 17:30:00,England National League,Hartlepool,Southend,Next best,0.8418083473633066,1.188,2026-11-28,2,WIN
 2026-11-28 17:30:00,Germany Bundesliga,Stuttgart,Ein Frankfurt,Next best,0.8559133753397525,1.168,2026-11-27,2,WIN
 2026-11-28 17:45:00,Netherlands Eredivisie,PSV Eindhoven,Go Ahead Eagles,Pick,0.8822438316277715,1.133,2026-11-27,2,WIN
@@ -219,11 +219,11 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-12-02 19:30:00,England Premier League,Liverpool,Sunderland,Next best,0.7986972497524415,1.252,2026-12-02,1,WIN
 2026-12-02 19:30:00,England Premier League,Man City,Leeds,Next best,0.8039738541512595,1.244,2026-12-02,0,LOSS
 2026-12-02 19:30:00,England Premier League,Hull,Nott'm Forest,Next best,0.8012118983236801,1.248,2026-12-02,0,LOSS
-2026-12-02 19:45:00,Scotland Premiership,Rangers,Dundee United,Next best,0.8262324639921739,1.21,2026-12-02,2,WIN
-2026-12-02 19:45:00,Scotland Premiership,Dundee,Celtic,Next best,0.8219286186892993,1.217,2026-12-02,2,WIN
-2026-12-02 19:45:00,Scotland Premiership,Kilmarnock,Hibernian,Next best,0.7980231992248984,1.253,2026-12-02,3,WIN
-2026-12-02 19:45:00,Scotland Premiership,St Johnstone,St Mirren,Next best,0.8077630629600443,1.238,2026-12-02,3,WIN
 2026-12-02 19:45:00,Scotland Premiership,Hearts,Aberdeen,Next best,0.8261879289884566,1.21,2026-12-02,1,WIN
+2026-12-02 19:45:00,Scotland Premiership,St Johnstone,St Mirren,Next best,0.8077630629600443,1.238,2026-12-02,3,WIN
+2026-12-02 19:45:00,Scotland Premiership,Dundee,Celtic,Next best,0.8219286186892993,1.217,2026-12-02,2,WIN
+2026-12-02 19:45:00,Scotland Premiership,Rangers,Dundee United,Next best,0.8262324639921739,1.21,2026-12-02,2,WIN
+2026-12-02 19:45:00,Scotland Premiership,Kilmarnock,Hibernian,Next best,0.7980231992248984,1.253,2026-12-02,3,WIN
 2026-12-02 20:15:00,England Premier League,Brentford,Arsenal,Next best,0.7961476887338194,1.256,2026-12-02,1,WIN
 2026-12-02 20:15:00,England Premier League,Newcastle,Man United,Next best,0.8279357917870283,1.208,2026-12-02,2,WIN
 2026-12-02 20:15:00,England Premier League,Aston Villa,Everton,Next best,0.8004540285987625,1.249,2026-12-02,2,WIN
@@ -233,11 +233,11 @@ date,comp_name,home,away,tier,p,fair_odds,logged,g2h,result
 2026-12-04 19:30:00,Germany Bundesliga,Bayern Munich,Paderborn,Pick,0.8805688076405679,1.136,2026-12-04,,
 2026-12-04 19:45:00,England National League,Wealdstone,Woking,Next best,0.8467512827323509,1.181,2026-12-04,,
 2026-12-05 13:00:00,Turkey Super Lig,Amedspor,Alanyaspor,Next best,0.8421860017359675,1.187,2026-12-04,,
-2026-12-05 14:30:00,Germany Bundesliga,Union Berlin,Hamburg,Next best,0.8400330338592644,1.19,2026-12-04,,
-2026-12-05 14:30:00,Germany Bundesliga,Leverkusen,M'gladbach,Next best,0.8542955702340113,1.171,2026-12-04,,
-2026-12-05 14:30:00,Germany Bundesliga,Augsburg,FC Koln,Next best,0.8375692163735087,1.194,2026-12-04,,
 2026-12-05 14:30:00,Germany Bundesliga,RB Leipzig,Mainz,Next best,0.8541794011688073,1.171,2026-12-04,,
 2026-12-05 14:30:00,Germany Bundesliga,Freiburg,Hoffenheim,Next best,0.8473936588752523,1.18,2026-12-04,,
+2026-12-05 14:30:00,Germany Bundesliga,Augsburg,FC Koln,Next best,0.8375692163735087,1.194,2026-12-04,,
+2026-12-05 14:30:00,Germany Bundesliga,Leverkusen,M'gladbach,Next best,0.8542955702340113,1.171,2026-12-04,,
+2026-12-05 14:30:00,Germany Bundesliga,Union Berlin,Hamburg,Next best,0.8400330338592644,1.19,2026-12-04,,
 2026-12-05 15:00:00,England National League,Tamworth,Altrincham,Next best,0.8448981899895469,1.184,2026-12-04,,
 2026-12-05 15:00:00,England National League,Yeovil,Hartlepool,Next best,0.8545879962389847,1.17,2026-12-04,,
 2026-12-05 15:00:00,England Premier League,Man United,Coventry,Next best,0.8394366857026732,1.191,2026-12-04,,
