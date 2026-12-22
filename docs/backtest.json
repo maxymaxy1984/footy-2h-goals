@@ -1,47 +1,47 @@
 {
   "summary": {
     "train_matches": 37941,
-    "test_matches": 10738,
+    "test_matches": 10917,
     "test_from": "2025-07-01",
-    "test_to": "2026-12-16",
-    "base_rate": 0.7975414416092382,
-    "brier_model": 0.1608009563907057,
-    "brier_baseline": 0.16178421579821853,
-    "logloss_model": 0.5017112536188705,
-    "logloss_baseline": 0.5047279702919304
+    "test_to": "2026-12-21",
+    "base_rate": 0.7982046349729779,
+    "brier_model": 0.1604274332650684,
+    "brier_baseline": 0.16141310648888146,
+    "logloss_model": 0.5008729676341239,
+    "logloss_baseline": 0.5038894013360058
   },
   "thresholds": [
     {
       "threshold": 0.8,
-      "picks": 3427,
-      "per_week": 47.1,
-      "hit_rate": 0.8290049606069448,
-      "avg_pred": 0.8195814514228346,
-      "fair_odds_hit": 1.206
+      "picks": 3514,
+      "per_week": 47.9,
+      "hit_rate": 0.829823562891292,
+      "avg_pred": 0.8197322287509387,
+      "fair_odds_hit": 1.205
     },
     {
       "threshold": 0.82,
-      "picks": 1378,
-      "per_week": 19.0,
-      "hit_rate": 0.8338171262699564,
-      "avg_pred": 0.8348894259097697,
-      "fair_odds_hit": 1.199
+      "picks": 1421,
+      "per_week": 19.4,
+      "hit_rate": 0.8325123152709359,
+      "avg_pred": 0.8350865357139802,
+      "fair_odds_hit": 1.201
     },
     {
       "threshold": 0.84,
-      "picks": 376,
-      "per_week": 5.2,
-      "hit_rate": 0.8776595744680851,
-      "avg_pred": 0.851795436706159,
-      "fair_odds_hit": 1.139
+      "picks": 396,
+      "per_week": 5.4,
+      "hit_rate": 0.8712121212121212,
+      "avg_pred": 0.8519750715894262,
+      "fair_odds_hit": 1.148
     },
     {
       "threshold": 0.86,
-      "picks": 66,
-      "per_week": 0.9,
-      "hit_rate": 0.8787878787878788,
-      "avg_pred": 0.8700554014656919,
-      "fair_odds_hit": 1.138
+      "picks": 70,
+      "per_week": 1.0,
+      "hit_rate": 0.8714285714285714,
+      "avg_pred": 0.8704060855258052,
+      "fair_odds_hit": 1.148
     },
     {
       "threshold": 0.88,
