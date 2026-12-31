@@ -1,39 +1,39 @@
 {
   "summary": {
     "train_matches": 37941,
-    "test_matches": 11031,
+    "test_matches": 11089,
     "test_from": "2025-07-01",
-    "test_to": "2026-12-28",
-    "base_rate": 0.7982050584715801,
-    "brier_model": 0.16042727033534077,
-    "brier_baseline": 0.16141286950781025,
-    "logloss_model": 0.5008674701222745,
-    "logloss_baseline": 0.5038888658469611
+    "test_to": "2026-12-30",
+    "base_rate": 0.7982685544233024,
+    "brier_model": 0.1603981018078465,
+    "brier_baseline": 0.16137733848461594,
+    "logloss_model": 0.5008045574616191,
+    "logloss_baseline": 0.5038085789550042
   },
   "thresholds": [
     {
       "threshold": 0.8,
-      "picks": 3569,
-      "per_week": 48.0,
-      "hit_rate": 0.8299243485570188,
-      "avg_pred": 0.8197951837612318,
+      "picks": 3592,
+      "per_week": 48.1,
+      "hit_rate": 0.8298997772828508,
+      "avg_pred": 0.8197662231404172,
       "fair_odds_hit": 1.205
     },
     {
       "threshold": 0.82,
-      "picks": 1452,
+      "picks": 1459,
       "per_week": 19.5,
-      "hit_rate": 0.8333333333333334,
-      "avg_pred": 0.8350959291130174,
+      "hit_rate": 0.8334475668265936,
+      "avg_pred": 0.8351045272392175,
       "fair_odds_hit": 1.2
     },
     {
       "threshold": 0.84,
-      "picks": 406,
+      "picks": 409,
       "per_week": 5.5,
-      "hit_rate": 0.8694581280788177,
-      "avg_pred": 0.8519442474208719,
-      "fair_odds_hit": 1.15
+      "hit_rate": 0.8704156479217604,
+      "avg_pred": 0.8518995439335562,
+      "fair_odds_hit": 1.149
     },
     {
       "threshold": 0.86,
